@@ -1,0 +1,22 @@
+{
+	"tooltip": {
+		"type": "static",
+		"arguments": ["slot","tip","x","y","sizeX","sizeY","split_lines"]
+	},
+	"label": {
+		"type": "static",
+		"arguments": ["axis","centralized","font","title","x","y","color","has_shadow"]
+	},
+	"entity_follow_mouse": {
+		"type": "static",
+		"arguments": ["axis","startX","startY","endX","endY","back","size","entity"]
+	},
+	"armor_stand": {
+		"type": "static",
+		"arguments": ["axis","startX","startY","endX","endY","size","basePlate","arms","rotation","angleX","angleY","translationX","translationY","translationZ"]
+	},
+	"smelt_animation": {
+		"type": "static",
+		"arguments": ["axis","lit","progress","lit_x","lit_y","x","y"]
+	}
+}

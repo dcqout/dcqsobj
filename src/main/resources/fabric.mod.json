@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "dcqsobj",
+	"version": "${version}",
+	"name": "Simple objects for Container Core",
+	"description": "Adds objects for container creations.",
+	"authors": [
+		"Dcqout"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/simpleobjects",
+		"sources": "https://github.com/dcqout/dcqsobj"
+	},
+	"license": "MPL-2.0",
+	"icon": "assets/dcqsobj/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"dcq.sobj.Main"
+		]
+	},
+	"mixins": [ ],
+	"depends": {
+		"dcqinvcore": ">=0.1.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
